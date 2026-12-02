@@ -6,6 +6,9 @@
 // ga = gols do adversário
 // r = V (vitória), E (empate), D (derrota)
 //
+// Assistências: assistencias: [{ j: "felipe", qtd: 2 }] (exemplo; preencher com dados reais).
+// Use [] se nenhuma assistência ocorreu e omita o campo se não houver registro.
+//
 // Escalação:
 // pos = GOL, FIX, ALE, ALD ou PIV
 // j = ID do jogador
@@ -131,7 +134,12 @@ const JOGOS = [
     competicao: 'Triangular Liga Valhalla 2026',
     data: '06/09/2026',
     horario: '18:00',
-    obs: 'Com o empate contra o Manicos, o Valhalla fechou o triangular campeão, com 4 pontos.'
+    obs: 'Com o empate contra o Manicos, o Valhalla fechou o triangular campeão, com 4 pontos.',
+    gols: [
+      { j: 'edu', nome: 'Eduardo Pinheiro', qtd: 1 },
+      { j: 'bigode', nome: 'João Bigode', qtd: 2 },
+      { j: 'neguinho', nome: 'Julio Neguinho', qtd: 1 }
+    ]
   },
 
   {
@@ -142,7 +150,13 @@ const JOGOS = [
     ga: 6,
     competicao: 'Triangular Liga Valhalla 2026',
     data: '06/09/2026',
-    horario: '17:00'
+    horario: '17:00',
+    gols: [
+      { j: 'thiago', nome: 'Thiago Roberto', qtd: 2 },
+      { j: 'felipe', nome: 'Felipe Viana', qtd: 1 },
+      { j: 'jhow', nome: 'Jhow Ribeiro', qtd: 1 },
+      { j: 'kelven', nome: 'Kelven Rhuan', qtd: 2 }
+    ]
   },
 
   // ==========================================
@@ -158,7 +172,10 @@ const JOGOS = [
     competicao: 'Amistoso',
     data: '30/08/2026',
     horario: '17:00',
-    local: 'Campo neutro'
+    local: 'Campo neutro',
+    gols: [
+      { j: 'thiago', nome: 'Thiago Roberto', qtd: 1 }
+    ]
   },
 
   {
@@ -170,7 +187,12 @@ const JOGOS = [
     competicao: 'Amistoso',
     data: '02/08/2026',
     horario: '17:00',
-    local: 'Fora de casa'
+    local: 'Fora de casa',
+    gols: [
+      { j: 'gui', nome: 'Guilherme Santana', qtd: 1 },
+      { j: 'neguinho', nome: 'Julio Neguinho', qtd: 1 },
+      { j: 'calebe', nome: 'Calebe Ferreira', qtd: 1 }
+    ]
   },
 
   {
@@ -187,7 +209,11 @@ const JOGOS = [
       gv: 3,
       ga: 2
     },
-    obs: 'Vitória do Valhalla na disputa de pênaltis por 3 a 2.'
+    obs: 'Vitória do Valhalla na disputa de pênaltis por 3 a 2.',
+    gols: [
+      { j: 'thiago', nome: 'Thiago Roberto', qtd: 1 },
+      { j: 'kelven', nome: 'Kelven Rhuan', qtd: 1 }
+    ]
   },
 
   // ==========================================
@@ -203,7 +229,13 @@ const JOGOS = [
     competicao: 'Contra',
     data: '16/08/2026',
     horario: '17:00',
-    local: 'Casa'
+    local: 'Casa',
+    gols: [
+      { j: 'thiago', nome: 'Thiago Roberto', qtd: 4 },
+      { j: 'kelven', nome: 'Kelven Rhuan', qtd: 4 },
+      { j: 'neguinho', nome: 'Julio Neguinho', qtd: 1 },
+      { contra: true, nome: 'Gol contra', qtd: 1 }
+    ]
   },
 
   {
@@ -215,7 +247,14 @@ const JOGOS = [
     competicao: 'Contra',
     data: '21/06/2026',
     horario: '17:00',
-    local: 'Casa'
+    local: 'Casa',
+    gols: [
+      { j: 'thiago', nome: 'Thiago Roberto', qtd: 5 },
+      { j: 'gui', nome: 'Guilherme Santana', qtd: 1 },
+      { j: 'neguinho', nome: 'Julio Neguinho', qtd: 4 },
+      { j: 'kelven', nome: 'Kelven Rhuan', qtd: 3 },
+      { j: 'edu', nome: 'Eduardo Pinheiro', qtd: 6 }
+    ]
   },
 
   // ==========================================
@@ -233,7 +272,13 @@ const JOGOS = [
     data: '31/05/2026',
     horario: '17:00',
     local: 'Campo neutro',
-    obs: 'Vice-campeão da Copa FJU 2026 – 2ª edição.'
+    obs: 'Vice-campeão da Copa FJU 2026 – 2ª edição.',
+    gols: [
+      { j: 'thiago', nome: 'Thiago Roberto', qtd: 2 },
+      { j: 'neguinho', nome: 'Julio Neguinho', qtd: 2 },
+      { j: 'edu', nome: 'Eduardo Pinheiro', qtd: 1 },
+      { j: 'luan', nome: 'Luan Sousa', qtd: 1 }
+    ]
   },
 
   {
@@ -245,7 +290,13 @@ const JOGOS = [
     competicao: 'Copa FJU 2026 – 2ª edição',
     data: '24/05/2026',
     horario: '10:00',
-    local: 'Fora de casa'
+    local: 'Fora de casa',
+    gols: [
+      { j: 'bigode', nome: 'João Bigode', qtd: 1 },
+      { j: 'kelven', nome: 'Kelven Rhuan', qtd: 2 },
+      { j: 'thiago', nome: 'Thiago Roberto', qtd: 1 },
+      { j: 'neguinho', nome: 'Julio Neguinho', qtd: 1 }
+    ]
   },
 
   {
@@ -257,7 +308,13 @@ const JOGOS = [
     competicao: 'Copa FJU 2026 – 2ª edição',
     data: '24/05/2026',
     horario: '00:00',
-    local: 'Casa'
+    local: 'Casa',
+    gols: [
+      { j: 'thiago', nome: 'Thiago Roberto', qtd: 4 },
+      { j: 'kelven', nome: 'Kelven Rhuan', qtd: 2 },
+      { j: 'neguinho', nome: 'Julio Neguinho', qtd: 2 },
+      { j: 'edu', nome: 'Eduardo Pinheiro', qtd: 1 }
+    ]
   },
 
   {
@@ -269,7 +326,13 @@ const JOGOS = [
     competicao: 'Copa FJU 2026 – 2ª edição',
     data: '26/04/2026',
     horario: '10:00',
-    local: 'Fora de casa'
+    local: 'Fora de casa',
+    gols: [
+      { j: 'gustavo', nome: 'Gustavo Araújo', qtd: 2 },
+      { j: 'kelven', nome: 'Kelven Rhuan', qtd: 3 },
+      { j: 'luan', nome: 'Luan Sousa', qtd: 2 },
+      { j: 'thiago', nome: 'Thiago Roberto', qtd: 4 }
+    ]
   },
 
   // ==========================================
@@ -286,7 +349,12 @@ const JOGOS = [
     data: '03/04/2026',
     horario: '10:00',
     local: 'Casa',
-    obs: 'Primeiro jogo com a camisa vermelha, preta e dourada.'
+    obs: 'Primeiro jogo com a camisa vermelha, preta e dourada.',
+    gols: [
+      { j: 'thiago', nome: 'Thiago Roberto', qtd: 1 },
+      { j: 'neguinho', nome: 'Julio Neguinho', qtd: 3 },
+      { j: 'bigode', nome: 'João Bigode', qtd: 1 }
+    ]
   },
 
   {
@@ -298,7 +366,14 @@ const JOGOS = [
     competicao: 'Amistoso',
     data: '22/02/2026',
     horario: '11:00',
-    local: 'Casa'
+    local: 'Casa',
+    gols: [
+      { j: 'carlos-daniel', nome: 'Carlos Daniel', qtd: 5 },
+      { j: 'felipe', nome: 'Felipe Viana', qtd: 3 },
+      { j: 'davi', nome: 'Davi', qtd: 3 },
+      { j: 'pedro', nome: 'Pedro', qtd: 2 },
+      { j: 'gustavo', nome: 'Gustavo Araújo', qtd: 2 }
+    ]
   },
 
   // ==========================================
@@ -306,41 +381,949 @@ const JOGOS = [
   // ==========================================
 
   {
-    id: 3,
-    adversario: 'Astro EC',
-    escudo: 'img/escudo_astro.jpeg',
-    gv: 8,
-    ga: 3,
-    competicao: 'Copa FJU 2025 – 1ª edição',
-    fase: 'Final',
-    data: '2025',
-    gols: [
-      { j: 'kelven', nome: 'Kelven' },
-      { j: 'thiago', nome: 'Thiago' },
-      { nome: 'Allan' }
+    "id": 3,
+    "adversario": "Astro E.C.",
+    "escudo": "img/escudo_astro.jpeg",
+    "gv": 8,
+    "ga": 3,
+    "competicao": "Copa FJU 2025 – 1ª edição",
+    "data": "14/12/2025",
+    "horario": "17:00",
+    "local": "Casa",
+    "gols": [
+      {
+        "j": "allan",
+        "nome": "Allan",
+        "qtd": 3
+      },
+      {
+        "j": "kelven",
+        "nome": "Kelven Rhuan",
+        "qtd": 2
+      },
+      {
+        "j": "thiago",
+        "nome": "Thiago Roberto",
+        "qtd": 3
+      }
     ],
-    obs: 'Primeiro título da história do clube, depois da desistência das outras equipes.'
+    "fase": "Final",
+    "obs": "Primeiro título da história do clube, depois da desistência das outras equipes."
   },
 
   {
-    id: 2,
-    adversario: 'Astro EC',
-    escudo: 'img/escudo_astro.jpeg',
-    gv: 6,
-    ga: 5,
-    competicao: 'Astro Cup 2025',
-    data: '2025',
-    obs: 'Depois deste jogo, o Valhalla deixou o torneio por adiamentos e falta de jogadores.'
+    "id": 21,
+    "adversario": "Astro E.C.",
+    "escudo": "img/escudo_astro.jpeg",
+    "gv": 5,
+    "ga": 7,
+    "competicao": "Copa FJU 2025 – 1ª edição",
+    "data": "30/11/2025",
+    "horario": "17:00",
+    "local": "Fora de casa",
+    "gols": [
+      {
+        "j": "kelven",
+        "nome": "Kelven Rhuan",
+        "qtd": 2
+      },
+      {
+        "j": "thiago",
+        "nome": "Thiago Roberto",
+        "qtd": 3
+      }
+    ],
+    "fase": "Fase de Grupos"
   },
 
   {
-    id: 1,
-    adversario: 'Fluxo',
-    escudo: 'img/escudo_fluxo.png',
-    r: 'D',
-    competicao: 'Primeiro jogo da história',
-    data: '03/08/2025',
-    obs: 'Placar não anotado.'
+    "id": 2,
+    "adversario": "Astro E.C.",
+    "escudo": "img/escudo_astro.jpeg",
+    "gv": 6,
+    "ga": 5,
+    "competicao": "Astro Cup 2025",
+    "data": "14/09/2025",
+    "horario": "17:00",
+    "local": "Casa",
+    "gols": [
+      {
+        "j": "kelven",
+        "nome": "Kelven Rhuan",
+        "qtd": 2
+      },
+      {
+        "j": "thiago",
+        "nome": "Thiago Roberto",
+        "qtd": 2
+      },
+      {
+        "j": "gui",
+        "nome": "Guilherme Santana",
+        "qtd": 2
+      }
+    ],
+    "fase": "Fase de Grupos",
+    "obs": "Depois deste jogo, o Valhalla deixou o torneio por adiamentos e falta de jogadores."
+  },
+
+  {
+    "id": 22,
+    "adversario": "Astro E.C.",
+    "escudo": "img/escudo_astro.jpeg",
+    "gv": 7,
+    "ga": 5,
+    "competicao": "Amistoso",
+    "data": "17/08/2025",
+    "horario": "17:00",
+    "local": "Casa",
+    "gols": [
+      {
+        "j": "gui",
+        "nome": "Guilherme Santana",
+        "qtd": 2
+      },
+      {
+        "j": "riquelmy-s",
+        "nome": "Riquelmy S.",
+        "qtd": 4
+      },
+      {
+        "j": "arthur-s",
+        "nome": "Arthur S.",
+        "qtd": 1
+      }
+    ]
+  },
+
+  {
+    "id": 1,
+    "adversario": "Fluxo",
+    "escudo": "img/escudo_fluxo.png",
+    "r": "D",
+    "competicao": "Amistoso",
+    "data": "03/08/2025",
+    "horario": "17:00",
+    "local": "Casa",
+    "obs": "Primeiro jogo da história. Placar não confirmado."
   }
 
 ];
+
+// Escalações históricas transcritas do PDF.
+const ESCALACOES_HISTORICAS = {
+  "7": {
+    "escalacao": [
+      {
+        "j": "jonas",
+        "pos": "GOL",
+        "x": 50.0,
+        "y": 88.0
+      },
+      {
+        "j": "kelven",
+        "pos": "LINHA",
+        "x": 50.0,
+        "y": 62.67
+      },
+      {
+        "j": "neguinho",
+        "pos": "LINHA",
+        "x": 33.33,
+        "y": 37.33
+      },
+      {
+        "j": "bigode",
+        "pos": "LINHA",
+        "x": 66.67,
+        "y": 37.33
+      },
+      {
+        "j": "edu",
+        "pos": "LINHA",
+        "x": 50.0,
+        "y": 12.0
+      }
+    ],
+    "reservas": [],
+    "modalidade": "futsal",
+    "formacao": "1-2-1"
+  },
+  "6": {
+    "escalacao": [
+      {
+        "j": "jonas",
+        "pos": "GOL",
+        "x": 50.0,
+        "y": 88.0
+      },
+      {
+        "j": "felipe",
+        "pos": "LINHA",
+        "x": 50.0,
+        "y": 62.67
+      },
+      {
+        "j": "calebe",
+        "pos": "LINHA",
+        "x": 33.33,
+        "y": 37.33
+      },
+      {
+        "j": "mateus",
+        "pos": "LINHA",
+        "x": 66.67,
+        "y": 37.33
+      },
+      {
+        "j": "thiago",
+        "pos": "LINHA",
+        "x": 50.0,
+        "y": 12.0
+      }
+    ],
+    "reservas": [
+      "jhow",
+      "kelven",
+      "vitor-hugo",
+      "luan"
+    ],
+    "modalidade": "futsal",
+    "formacao": "1-2-1"
+  },
+  "18": {
+    "escalacao": [
+      {
+        "j": "jonas",
+        "pos": "GOL",
+        "x": 50.0,
+        "y": 88.0
+      },
+      {
+        "j": "isaque",
+        "pos": "LINHA",
+        "x": 20.0,
+        "y": 69.0
+      },
+      {
+        "j": "tavares",
+        "pos": "LINHA",
+        "x": 40.0,
+        "y": 69.0
+      },
+      {
+        "j": "felipe",
+        "pos": "LINHA",
+        "x": 60.0,
+        "y": 69.0
+      },
+      {
+        "j": "calebe",
+        "pos": "LINHA",
+        "x": 80.0,
+        "y": 69.0
+      },
+      {
+        "j": "luan",
+        "pos": "LINHA",
+        "x": 50.0,
+        "y": 50.0
+      },
+      {
+        "j": "edu",
+        "pos": "LINHA",
+        "x": 33.33,
+        "y": 31.0
+      },
+      {
+        "j": "neguinho",
+        "pos": "LINHA",
+        "x": 66.67,
+        "y": 31.0
+      },
+      {
+        "j": "felipe-santos",
+        "pos": "LINHA",
+        "x": 25.0,
+        "y": 12.0
+      },
+      {
+        "j": "thiago",
+        "pos": "LINHA",
+        "x": 50.0,
+        "y": 12.0
+      },
+      {
+        "j": "bigode",
+        "pos": "LINHA",
+        "x": 75.0,
+        "y": 12.0
+      }
+    ],
+    "reservas": [
+      "lucas-s",
+      "jhow"
+    ],
+    "modalidade": "campo",
+    "formacao": "4-1-2-3"
+  },
+  "17": {
+    "escalacao": [
+      {
+        "j": "felipe",
+        "pos": "GOL",
+        "x": 50.0,
+        "y": 88.0
+      },
+      {
+        "j": "kelven",
+        "pos": "LINHA",
+        "x": 50.0,
+        "y": 62.67
+      },
+      {
+        "j": "neguinho",
+        "pos": "LINHA",
+        "x": 33.33,
+        "y": 37.33
+      },
+      {
+        "j": "edu",
+        "pos": "LINHA",
+        "x": 66.67,
+        "y": 37.33
+      },
+      {
+        "j": "thiago",
+        "pos": "LINHA",
+        "x": 50.0,
+        "y": 12.0
+      }
+    ],
+    "reservas": [
+      "calebe"
+    ],
+    "modalidade": "futsal",
+    "formacao": "1-2-1"
+  },
+  "16": {
+    "escalacao": [
+      {
+        "j": "jhow",
+        "pos": "GOL",
+        "x": 50.0,
+        "y": 88.0
+      },
+      {
+        "j": "isaque",
+        "pos": "LINHA",
+        "x": 20.0,
+        "y": 62.67
+      },
+      {
+        "j": "tavares",
+        "pos": "LINHA",
+        "x": 40.0,
+        "y": 62.67
+      },
+      {
+        "j": "felipe",
+        "pos": "LINHA",
+        "x": 60.0,
+        "y": 62.67
+      },
+      {
+        "j": "gui",
+        "pos": "LINHA",
+        "x": 80.0,
+        "y": 62.67
+      },
+      {
+        "j": "bigode",
+        "pos": "LINHA",
+        "x": 20.0,
+        "y": 37.33
+      },
+      {
+        "j": "caio",
+        "pos": "LINHA",
+        "x": 40.0,
+        "y": 37.33
+      },
+      {
+        "j": "edu",
+        "pos": "LINHA",
+        "x": 60.0,
+        "y": 37.33
+      },
+      {
+        "j": "neguinho",
+        "pos": "LINHA",
+        "x": 80.0,
+        "y": 37.33
+      },
+      {
+        "j": "kelven",
+        "pos": "LINHA",
+        "x": 33.33,
+        "y": 12.0
+      },
+      {
+        "j": "thiago",
+        "pos": "LINHA",
+        "x": 66.67,
+        "y": 12.0
+      }
+    ],
+    "reservas": [
+      "calebe"
+    ],
+    "modalidade": "campo",
+    "formacao": "4-4-2"
+  },
+  "15": {
+    "escalacao": [
+      {
+        "j": "yago",
+        "pos": "GOL",
+        "x": 50.0,
+        "y": 88.0
+      },
+      {
+        "j": "gustavo",
+        "pos": "LINHA",
+        "x": 20.0,
+        "y": 69.0
+      },
+      {
+        "j": "tavares",
+        "pos": "LINHA",
+        "x": 40.0,
+        "y": 69.0
+      },
+      {
+        "j": "felipe",
+        "pos": "LINHA",
+        "x": 60.0,
+        "y": 69.0
+      },
+      {
+        "j": "gui",
+        "pos": "LINHA",
+        "x": 80.0,
+        "y": 69.0
+      },
+      {
+        "j": "mateus",
+        "pos": "LINHA",
+        "x": 50.0,
+        "y": 50.0
+      },
+      {
+        "j": "bigode",
+        "pos": "LINHA",
+        "x": 25.0,
+        "y": 31.0
+      },
+      {
+        "j": "edu",
+        "pos": "LINHA",
+        "x": 50.0,
+        "y": 31.0
+      },
+      {
+        "j": "neguinho",
+        "pos": "LINHA",
+        "x": 75.0,
+        "y": 31.0
+      },
+      {
+        "j": "kelven",
+        "pos": "LINHA",
+        "x": 33.33,
+        "y": 12.0
+      },
+      {
+        "j": "thiago",
+        "pos": "LINHA",
+        "x": 66.67,
+        "y": 12.0
+      }
+    ],
+    "reservas": [
+      "luan"
+    ],
+    "modalidade": "campo",
+    "formacao": "4-1-3-2"
+  },
+  "14": {
+    "escalacao": [
+      {
+        "j": "rafael",
+        "pos": "GOL",
+        "x": 50.0,
+        "y": 88.0
+      },
+      {
+        "j": "felipe",
+        "pos": "LINHA",
+        "x": 50.0,
+        "y": 62.67
+      },
+      {
+        "j": "kelven",
+        "pos": "LINHA",
+        "x": 33.33,
+        "y": 37.33
+      },
+      {
+        "j": "gui",
+        "pos": "LINHA",
+        "x": 66.67,
+        "y": 37.33
+      },
+      {
+        "j": "thiago",
+        "pos": "LINHA",
+        "x": 50.0,
+        "y": 12.0
+      }
+    ],
+    "reservas": [
+      "gustavo",
+      "yago",
+      "edu",
+      "neguinho"
+    ],
+    "modalidade": "futsal",
+    "formacao": "1-2-1"
+  },
+  "5": {
+    "escalacao": [
+      {
+        "j": "felipe",
+        "pos": "GOL",
+        "x": 50.0,
+        "y": 88.0
+      },
+      {
+        "j": "kelven",
+        "pos": "LINHA",
+        "x": 50.0,
+        "y": 62.67
+      },
+      {
+        "j": "edu",
+        "pos": "LINHA",
+        "x": 33.33,
+        "y": 37.33
+      },
+      {
+        "j": "luan",
+        "pos": "LINHA",
+        "x": 66.67,
+        "y": 37.33
+      },
+      {
+        "j": "thiago",
+        "pos": "LINHA",
+        "x": 50.0,
+        "y": 12.0
+      }
+    ],
+    "reservas": [
+      "bigode",
+      "neguinho"
+    ],
+    "modalidade": "futsal",
+    "formacao": "1-2-1"
+  },
+  "13": {
+    "escalacao": [
+      {
+        "j": "felipe",
+        "pos": "GOL",
+        "x": 50.0,
+        "y": 88.0
+      },
+      {
+        "j": "neguinho",
+        "pos": "LINHA",
+        "x": 33.33,
+        "y": 62.67
+      },
+      {
+        "j": "bigode",
+        "pos": "LINHA",
+        "x": 66.67,
+        "y": 62.67
+      },
+      {
+        "j": "kelven",
+        "pos": "LINHA",
+        "x": 50.0,
+        "y": 37.33
+      },
+      {
+        "j": "edu",
+        "pos": "LINHA",
+        "x": 50.0,
+        "y": 12.0
+      }
+    ],
+    "reservas": [
+      "thiago"
+    ],
+    "modalidade": "futsal",
+    "formacao": "2-1-1"
+  },
+  "12": {
+    "escalacao": [
+      {
+        "j": "felipe",
+        "pos": "GOL",
+        "x": 50.0,
+        "y": 88.0
+      },
+      {
+        "j": "neguinho",
+        "pos": "LINHA",
+        "x": 33.33,
+        "y": 62.67
+      },
+      {
+        "j": "bigode",
+        "pos": "LINHA",
+        "x": 66.67,
+        "y": 62.67
+      },
+      {
+        "j": "kelven",
+        "pos": "LINHA",
+        "x": 50.0,
+        "y": 37.33
+      },
+      {
+        "j": "thiago",
+        "pos": "LINHA",
+        "x": 50.0,
+        "y": 12.0
+      }
+    ],
+    "reservas": [
+      "edu"
+    ],
+    "modalidade": "futsal",
+    "formacao": "2-1-1"
+  },
+  "11": {
+    "escalacao": [
+      {
+        "j": "felipe",
+        "pos": "GOL",
+        "x": 50.0,
+        "y": 88.0
+      },
+      {
+        "j": "kelven",
+        "pos": "LINHA",
+        "x": 50.0,
+        "y": 62.67
+      },
+      {
+        "j": "gustavo",
+        "pos": "LINHA",
+        "x": 33.33,
+        "y": 37.33
+      },
+      {
+        "j": "luan",
+        "pos": "LINHA",
+        "x": 66.67,
+        "y": 37.33
+      },
+      {
+        "j": "thiago",
+        "pos": "LINHA",
+        "x": 50.0,
+        "y": 12.0
+      }
+    ],
+    "reservas": [],
+    "modalidade": "futsal",
+    "formacao": "1-2-1"
+  },
+  "4": {
+    "escalacao": [
+      {
+        "j": "jhow",
+        "pos": "GOL",
+        "x": 50.0,
+        "y": 88.0
+      },
+      {
+        "j": "neguinho",
+        "pos": "LINHA",
+        "x": 50.0,
+        "y": 62.67
+      },
+      {
+        "j": "felipe",
+        "pos": "LINHA",
+        "x": 33.33,
+        "y": 37.33
+      },
+      {
+        "j": "kelven",
+        "pos": "LINHA",
+        "x": 66.67,
+        "y": 37.33
+      },
+      {
+        "j": "thiago",
+        "pos": "LINHA",
+        "x": 50.0,
+        "y": 12.0
+      }
+    ],
+    "reservas": [
+      "edu",
+      "bigode",
+      "neguinho"
+    ],
+    "modalidade": "futsal",
+    "formacao": "1-2-1"
+  },
+  "10": {
+    "escalacao": [
+      {
+        "j": "yago",
+        "pos": "GOL",
+        "x": 50.0,
+        "y": 88.0
+      },
+      {
+        "j": "felipe",
+        "pos": "LINHA",
+        "x": 50.0,
+        "y": 62.67
+      },
+      {
+        "j": "davi",
+        "pos": "LINHA",
+        "x": 33.33,
+        "y": 37.33
+      },
+      {
+        "j": "pedro",
+        "pos": "LINHA",
+        "x": 66.67,
+        "y": 37.33
+      },
+      {
+        "j": "carlos-daniel",
+        "pos": "LINHA",
+        "x": 50.0,
+        "y": 12.0
+      }
+    ],
+    "reservas": [
+      "rafael",
+      "gustavo"
+    ],
+    "modalidade": "futsal",
+    "formacao": "1-2-1"
+  },
+  "3": {
+    "escalacao": [
+      {
+        "j": "edson-s",
+        "pos": "GOL",
+        "x": 50.0,
+        "y": 88.0
+      },
+      {
+        "j": "kelven",
+        "pos": "LINHA",
+        "x": 50.0,
+        "y": 62.67
+      },
+      {
+        "j": "allan",
+        "pos": "LINHA",
+        "x": 33.33,
+        "y": 37.33
+      },
+      {
+        "j": "ruan-fju",
+        "pos": "LINHA",
+        "x": 66.67,
+        "y": 37.33
+      },
+      {
+        "j": "thiago",
+        "pos": "LINHA",
+        "x": 50.0,
+        "y": 12.0
+      }
+    ],
+    "reservas": [
+      "rafael"
+    ],
+    "modalidade": "futsal",
+    "formacao": "1-2-1"
+  },
+  "21": {
+    "escalacao": [
+      {
+        "j": "kelven",
+        "pos": "GOL",
+        "x": 50.0,
+        "y": 88.0
+      },
+      {
+        "j": "felipe",
+        "pos": "LINHA",
+        "x": 33.33,
+        "y": 50.0
+      },
+      {
+        "j": "rafael",
+        "pos": "LINHA",
+        "x": 66.67,
+        "y": 50.0
+      },
+      {
+        "j": "thiago",
+        "pos": "LINHA",
+        "x": 50.0,
+        "y": 12.0
+      }
+    ],
+    "reservas": [],
+    "modalidade": "futsal",
+    "formacao": "2-1"
+  },
+  "2": {
+    "escalacao": [
+      {
+        "j": "yago",
+        "pos": "GOL",
+        "x": 50.0,
+        "y": 88.0
+      },
+      {
+        "j": "felipe",
+        "pos": "LINHA",
+        "x": 33.33,
+        "y": 62.67
+      },
+      {
+        "j": "kelven",
+        "pos": "LINHA",
+        "x": 66.67,
+        "y": 62.67
+      },
+      {
+        "j": "gui",
+        "pos": "LINHA",
+        "x": 50.0,
+        "y": 37.33
+      },
+      {
+        "j": "thiago",
+        "pos": "LINHA",
+        "x": 50.0,
+        "y": 12.0
+      }
+    ],
+    "reservas": [
+      "rafael",
+      "gustavo",
+      "diogo"
+    ],
+    "modalidade": "futsal",
+    "formacao": "2-1-1"
+  },
+  "22": {
+    "escalacao": [
+      {
+        "j": "gustavo-hashimoto",
+        "pos": "GOL",
+        "x": 50.0,
+        "y": 88.0
+      },
+      {
+        "j": "felipe",
+        "pos": "LINHA",
+        "x": 50.0,
+        "y": 62.67
+      },
+      {
+        "j": "luan",
+        "pos": "LINHA",
+        "x": 33.33,
+        "y": 37.33
+      },
+      {
+        "j": "gui",
+        "pos": "LINHA",
+        "x": 66.67,
+        "y": 37.33
+      },
+      {
+        "j": "carlos-daniel",
+        "pos": "LINHA",
+        "x": 50.0,
+        "y": 12.0
+      }
+    ],
+    "reservas": [
+      "riquelmy-s",
+      "arthur-s"
+    ],
+    "modalidade": "futsal",
+    "formacao": "1-2-1"
+  },
+  "1": {
+    "escalacao": [
+      {
+        "j": "gustavo-hashimoto",
+        "pos": "GOL",
+        "x": 50.0,
+        "y": 88.0
+      },
+      {
+        "j": "felipe",
+        "pos": "LINHA",
+        "x": 50.0,
+        "y": 62.67
+      },
+      {
+        "j": "gui",
+        "pos": "LINHA",
+        "x": 33.33,
+        "y": 37.33
+      },
+      {
+        "j": "davi",
+        "pos": "LINHA",
+        "x": 66.67,
+        "y": 37.33
+      },
+      {
+        "j": "carlos-daniel",
+        "pos": "LINHA",
+        "x": 50.0,
+        "y": 12.0
+      }
+    ],
+    "reservas": [
+      "rafael",
+      "gustavo"
+    ],
+    "modalidade": "futsal",
+    "formacao": "1-2-1"
+  }
+};
+JOGOS.forEach(j => { if (ESCALACOES_HISTORICAS[j.id]) Object.assign(j, ESCALACOES_HISTORICAS[j.id]); });

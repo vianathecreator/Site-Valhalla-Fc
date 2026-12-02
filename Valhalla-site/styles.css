@@ -758,3 +758,29 @@ footer {
     }
 
 }
+
+/* Rankings de estatísticas */
+.ranking-filtro { display:flex; align-items:center; gap:12px; flex-wrap:wrap; margin-bottom:16px; }
+.ranking-filtro select { background:var(--g); color:var(--b); border:1px solid var(--l); border-radius:4px; padding:10px; font:inherit; }
+.rankings { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px; margin:24px 0; align-items:start; }
+.ranking { padding:16px; border-top:3px solid var(--r); }
+.ranking h2 { font-size:1.8rem; margin-bottom:16px; }
+.ranking-linha { display:flex; align-items:center; gap:9px; padding:12px 0; border-top:1px solid var(--l); text-decoration:none; }
+.ranking-linha:hover { color:var(--o); }
+.ranking-linha img { width:42px; height:42px; object-fit:cover; object-position:top; border-radius:50%; flex-shrink:0; }
+.ranking-pos { color:var(--m); min-width:25px; font-weight:600; }
+.ranking-linha:first-of-type .ranking-pos { color:var(--o); }
+.ranking-nome { flex:1; min-width:0; font-weight:600; line-height:1.2; overflow-wrap:anywhere; }
+.ranking-linha small { display:block; color:var(--m); font:400 .75rem Barlow,sans-serif; }
+.ranking-linha strong { color:var(--o); text-align:right; font:1.6rem Norse,Anton,sans-serif; }
+.ranking-vazio { padding:16px 0; }
+@media(max-width:950px) { .rankings { grid-template-columns:1fr; } nav a { padding:8px 6px; } }
+@media(min-width:761px) and (max-width:950px) { .menu { display:block; } nav { display:none; position:absolute; top:100%; left:0; right:0; background:#000; flex-direction:column; padding:12px 20px; } nav.aberto { display:flex; } }
+
+/* Mesmo padrão visual para campo e quadra. */
+.quadra.campo { max-width: 420px; aspect-ratio: 3/4; }
+.quadra.campo .atl { width: 24%; }
+.quadra.campo .atl b { width: clamp(30px, 8vw, 44px); height: clamp(30px, 8vw, 44px); }
+.quadra.campo .atl span { overflow-wrap: anywhere; line-height: 1.1; }
+.reservas-quadra { max-width: 420px; margin: 0 auto 12px; text-align: center; font-size: .85rem; }
+.reservas-quadra i { color: var(--o); font-style: normal; display: inline-block; margin: 3px 6px; font-size: .75rem; }
