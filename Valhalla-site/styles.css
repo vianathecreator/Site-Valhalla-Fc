@@ -784,3 +784,20 @@ footer {
 .quadra.campo .atl span { overflow-wrap: anywhere; line-height: 1.1; }
 .reservas-quadra { max-width: 420px; margin: 0 auto 12px; text-align: center; font-size: .85rem; }
 .reservas-quadra i { color: var(--o); font-style: normal; display: inline-block; margin: 3px 6px; font-size: .75rem; }
+
+/* Informações individuais dos atletas */
+.perfil-colunas { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:20px; }
+.perfil-detalhes { display:grid; grid-template-columns:minmax(0,1fr); row-gap:0; }
+.perfil-detalhes > .t { margin:0 0 24px; }
+.perfil-detalhes > .card:not(:last-child), .perfil-detalhes > .perfil-colunas { margin-bottom:40px; }
+.perfil-detalhes .card { padding:24px; }
+.perfil-colunas > section { display:flex; flex-direction:column; min-width:0; }
+.perfil-colunas > section > .card { flex:1; }
+.perfil-bio p + p { margin-top:12px; }
+.perfil-lista { list-style:none; margin:0; padding:0; }
+.perfil-lista li { display:flex; flex-direction:column; gap:4px; padding:12px 0; border-bottom:1px solid #333; }
+.perfil-lista li:last-child { border-bottom:0; }
+.perfil-lista span,.perfil-redes span,.perfil-vazio { color:#aaa; font-size:.9rem; }
+.perfil-redes { display:flex; flex-wrap:wrap; gap:24px; }
+.perfil-redes a { display:flex; flex-direction:column; gap:5px; overflow-wrap:anywhere; }
+@media(max-width:650px){.perfil-colunas{grid-template-columns:1fr;gap:32px;}.perfil-detalhes .card{padding:20px;} .perfil .stats{flex-wrap:wrap;} .perfil .stats .card{min-width:95px;}}

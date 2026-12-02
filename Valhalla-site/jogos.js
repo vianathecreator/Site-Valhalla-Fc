@@ -38,7 +38,7 @@ const JOGOS = [
       { j: 'edu', nome: 'Edu', qtd: 2 }
     ],
     escalacao: [
-      { pos: 'GOL', j: 'luan', num: 1 },
+      { pos: 'GOL', j: 'luan-01', num: '01' },
       { pos: 'FIX', j: 'edu' },
       { pos: 'ALE', j: 'mateus' },
       { pos: 'ALD', j: 'felipe' },
@@ -1327,3 +1327,6 @@ const ESCALACOES_HISTORICAS = {
   }
 };
 JOGOS.forEach(j => { if (ESCALACOES_HISTORICAS[j.id]) Object.assign(j, ESCALACOES_HISTORICAS[j.id]); });
+
+// Totais informados por temporada, sem atribuição a partidas.
+const ASSISTENCIAS_TEMPORADA = { "2025": {}, "2026": { gui: 3, bigode: 3, mateus: 3, edu: 8, neguinho: 4, thiago: 4, felipe: 4, kelven: 17, luan: 5, rafael: 2 } };

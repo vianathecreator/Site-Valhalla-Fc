@@ -5,7 +5,7 @@ const CLUBE = {
   redes: { Instagram: 'https://www.instagram.com/valhallafcbr/', TikTok: '', YouTube: '', WhatsApp: '', Email: '' }
 };
 const NOTICIAS = [
-  { data: '02/12/2026', titulo: 'Valhalla lança página oficial de estatísticas', texto: 'Confira os rankings de artilheiros e jogadores com mais partidas registradas, com filtros por temporada. A seção de assistências está preparada para receber novos dados.', link: 'estatisticas.html' },
+  { data: '02/12/2026', titulo: 'Valhalla lança página oficial de estatísticas', texto: 'Confira os rankings de artilheiros e jogadores com mais partidas registradas, com filtros por temporada. Confira também os totais de assistências registrados por temporada.', link: 'estatisticas.html' },
   { data: '02/12/2026', titulo: 'A história do Valhalla agora está no site', texto: 'Consulte os resultados, autores dos gols e escalações disponíveis das temporadas de 2025 e 2026, incluindo partidas de campo e futsal.', link: 'jogos.html' },
   { data: '29/11/2026', titulo: 'Valhalla goleia o Teimosos por 7 a 2', texto: 'Os Guerreiros da Quebrada conquistaram uma vitória na quarta rodada da Copa FJU, no CEU Alto Alegre, com cinco gols de Thiago e dois de Edu.', link: 'jogos.html#20' },
   { data: '29/11/2026', titulo: 'Thiago marca cinco gols na Copa FJU', texto: 'O camisa 9 foi o destaque ofensivo na vitória sobre o Teimosos, balançando as redes cinco vezes. Confira seus números pelo clube.', link: 'jogador.html?id=thiago' }
@@ -49,7 +49,10 @@ if (pg === 'jogador') {
     const ps = JOGOS.filter(j => (j.escalacao || []).some(e => e.j === p.id || e.res === p.id) || (j.reservas || []).includes(p.id) || (j.gols || []).some(g => g.j === p.id));
     let g = 0, mais = false;
     ps.forEach(j => (j.gols || []).forEach(x => { if (x.j === p.id) { if (x.qtd) g += x.qtd; else { g++; mais = true; } } }));
-    $('#app').innerHTML = `<div class="wrap"><a class="voltar" href="elenco.html">‹ Elenco</a><div class="perfil"><img src="${p.foto}" alt="${p.nome}"><div><div class="big">${p.num ?? '–'}</div><h1>${p.nome}</h1><p class="sub">${p.pos.join(' / ')}</p>${p.bio ? `<p style="margin-top:12px">${p.bio}</p>` : ''}<div class="stats"><div class="card"><b>${ps.length}</b>Partidas registradas</div><div class="card"><b>${g}${mais ? '+' : ''}</b>Gols registrados</div></div></div></div>${ps.length ? `<h2 class="t">Partidas</h2><div class="grade">${ps.map(cardJogo).join('')}</div>` : ''}</div>`;
+    const vazio = '<p class="perfil-vazio">Informações ainda não cadastradas.</p>';
+    const listaPerfil = itens => itens?.length ? `<ul class="perfil-lista">${itens.map(([ano, nome]) => `<li><span>${ano}</span><strong>${nome}</strong></li>`).join('')}</ul>` : vazio;
+    const detalhes = `<section class="perfil-detalhes"><h2 class="t">Biografia</h2><div class="card perfil-bio">${p.bio ? p.bio.split('\n\n').map(t => `<p>${t}</p>`).join('') : vazio}</div><div class="perfil-colunas"><section><h2 class="t">Carreira</h2><div class="card">${listaPerfil(p.carreira)}</div></section><section><h2 class="t">Títulos</h2><div class="card">${listaPerfil(p.titulos)}</div></section></div><h2 class="t">Redes sociais</h2><div class="card perfil-redes">${p.redes?.length ? p.redes.map(([tipo, nome, url]) => `<a href="${url}" target="_blank" rel="noopener noreferrer"><span>${tipo}</span><strong>${nome}</strong></a>`).join('') : vazio}</div></section>`;
+    $('#app').innerHTML = `<div class="wrap"><a class="voltar" href="elenco.html">‹ Elenco</a><div class="perfil"><img src="${p.foto}" alt="${p.nome}"><div><div class="big">${p.num ?? '–'}</div><h1>${p.nome}</h1><p class="sub">${p.pos.join(' / ')}</p><div class="stats"><div class="card"><b>${ps.length}</b>Partidas registradas</div><div class="card"><b>${g}${mais ? '+' : ''}</b>Gols registrados</div><div class="card"><b>${Object.values(ASSISTENCIAS_TEMPORADA).reduce((n, a) => n + (a[p.id] || 0), 0)}</b>Assistências registradas</div></div></div></div>${detalhes}</div>`;
   }
 }
 

@@ -10,7 +10,7 @@ function renderRankings() {
     const presentes = new Set();
     (j.escalacao || []).forEach(e => { presentes.add(e.j); if (e.res) presentes.add(e.res); });
     (j.reservas || []).forEach(id => presentes.add(id));
-    ['gols', 'assistencias'].forEach(tipo => (j[tipo] || []).forEach(e => {
+    ['gols'].forEach(tipo => (j[tipo] || []).forEach(e => {
       if (e.contra) return;
       const id = e.j || (e.nome ? 'historico:' + e.nome : null);
       if (!id) return;
@@ -24,11 +24,15 @@ function renderRankings() {
     }));
     presentes.forEach(id => { if (dados.has(id)) dados.get(id).jogos++; });
   });
+  Object.entries(ASSISTENCIAS_TEMPORADA).forEach(([a, totais]) => {
+    if (temporada.value && temporada.value !== a) return;
+    Object.entries(totais).forEach(([id, qtd]) => { if (dados.has(id)) dados.get(id).assistencias += qtd; });
+  });
   const ranking = (tipo, titulo, unidade) => {
     const lista = [...dados.values()].filter(p => p[tipo] > 0).sort((a,b) => b[tipo]-a[tipo] || a.nome.localeCompare(b.nome, 'pt-BR'));
-    return `<section class="ranking card"><h2>${titulo}</h2>${lista.length ? lista.map((p,i) => `<${p.historico ? 'div' : 'a'} class="ranking-linha" ${p.historico ? '' : `href="jogador.html?id=${p.id}"`}><span class="ranking-pos">${lista.findIndex(x => x[tipo] === p[tipo])+1}º</span><img src="${p.foto}" alt="" loading="lazy"><span class="ranking-nome">${p.apelido || p.nome}<small>${p.pos[0]}</small></span><strong>${p[tipo]}${tipo === 'gols' && p.minimo ? '+' : ''}<small>${unidade}</small></strong></${p.historico ? 'div' : 'a'}>`).join('') : `<p class="ranking-vazio">${tipo === 'assistencias' && !jogos.some(j => Array.isArray(j.assistencias)) ? 'Assistências ainda não cadastradas.' : 'Nenhum registro disponível neste período.'}</p>`}</section>`;
+    return `<section class="ranking card"><h2>${titulo}</h2>${lista.length ? lista.map((p,i) => `<${p.historico ? 'div' : 'a'} class="ranking-linha" ${p.historico ? '' : `href="jogador.html?id=${p.id}"`}><span class="ranking-pos">${lista.findIndex(x => x[tipo] === p[tipo])+1}º</span><img src="${p.foto}" alt="" loading="lazy"><span class="ranking-nome">${p.apelido || p.nome}<small>${p.pos[0]}</small></span><strong>${p[tipo]}${tipo === 'gols' && p.minimo ? '+' : ''}<small>${unidade}</small></strong></${p.historico ? 'div' : 'a'}>`).join('') : `<p class="ranking-vazio">${tipo === 'assistencias' && !jogos.some(j => Array.isArray(j.assistencias)) ? 'Nenhuma assistência registrada neste período.' : 'Nenhum registro disponível neste período.'}</p>`}</section>`;
   };
-  document.querySelector('#cobertura').textContent = `${jogos.length} partidas no histórico • ${jogos.filter(j => Array.isArray(j.gols)).length} com autores de gols • ${jogos.filter(j => Array.isArray(j.assistencias)).length} com registros de assistências • ${jogos.filter(j => Array.isArray(j.escalacao)).length} com escalação`;
+  document.querySelector('#cobertura').textContent = `${jogos.length} partidas no histórico • ${jogos.filter(j => Array.isArray(j.gols)).length} com autores de gols • assistências por temporada (sem vínculo a partidas) • ${jogos.filter(j => Array.isArray(j.escalacao)).length} com escalação`;
   document.querySelector('#rankings').innerHTML = ranking('gols','Artilheiros','gols') + ranking('assistencias','Maiores assistentes','assist.') + ranking('jogos','Mais jogos','jogos');
 }
 temporada.addEventListener('change', renderRankings);
