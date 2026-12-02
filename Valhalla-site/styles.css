@@ -340,6 +340,12 @@ a.card:hover {
     object-fit: contain;
 }
 
+.esc.adv {
+    border-radius: 50%;
+    object-fit: cover;
+    background: #fff;
+}
+
 .inic {
     border-radius: 50%;
     background: var(--l);

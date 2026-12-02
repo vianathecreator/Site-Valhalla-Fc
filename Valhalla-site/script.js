@@ -18,7 +18,7 @@ const NR = { V: 'Vitória', E: 'Empate', D: 'Derrota' };
 const res = j => j.r || (j.gv > j.ga ? 'V' : j.gv < j.ga ? 'D' : 'E');
 const placar = j => j.gv == null ? '– x –' : `${j.gv} x ${j.ga}`;
 const vesc = '<img class="esc" src="img/escudo_valhalla.png" alt="Valhalla">';
-const esc = j => j.escudo ? `<img class="esc" src="${j.escudo}" alt="${j.adversario}">` : `<span class="inic">${j.adversario[0]}</span>`;
+const esc = j => j.escudo ? `<img class="esc adv" src="${j.escudo}" alt="${j.adversario}">` : `<span class="inic">${j.adversario[0]}</span>`;
 const cardJogo = j => `<a class="card jogo" href="jogos.html#${j.id}"><div class="l">${j.data ? j.data + '<br>' : ''}${j.competicao}</div><div class="p">${vesc}<span>${placar(j)}</span>${esc(j)}</div><div class="l"><b>Valhalla x ${j.adversario}</b> <span class="tag ${res(j)}">${NR[res(j)]}</span></div></a>`;
 const redes = (c = 'btn o') => Object.entries(CLUBE.redes).filter(([, v]) => v).map(([k, v]) => `<a class="${c}" href="${v.includes('@') && !v.startsWith('http') ? 'mailto:' + v : v}" target="_blank" rel="noopener">${k}</a>`).join('');
 
