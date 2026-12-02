@@ -22,6 +22,7 @@ const JOGOS = [
   {
     id: 20,
     adversario: 'Teimosos',
+    escudo: 'img/escudo_teimosos.jpeg',
     gv: 7,
     ga: 2,
     competicao: 'Copa FJU – 3ª edição',
@@ -45,6 +46,7 @@ const JOGOS = [
   {
     id: 19,
     adversario: 'Astro E.C.',
+    escudo: 'img/escudo_astro.jpeg',
     gv: 5,
     ga: 8,
     competicao: 'Copa FJU – 3ª edição',
@@ -69,6 +71,7 @@ const JOGOS = [
   {
     id: 9,
     adversario: 'Manicos',
+    escudo: 'img/escudo_manicos.jpeg',
     gv: 6,
     ga: 1,
     competicao: 'Copa FJU – 3ª edição',
@@ -93,7 +96,7 @@ const JOGOS = [
   {
     id: 8,
     adversario: 'A. A. Alto Alegre',
-    escudo: 'img/escudo_altoalegre.png',
+    escudo: 'img/escudo_altoalegre.jpeg',
     gv: 4,
     ga: 5,
     competicao: 'Copa FJU – 3ª edição',
@@ -122,6 +125,7 @@ const JOGOS = [
   {
     id: 7,
     adversario: 'Hooligans',
+    escudo: 'img/escudo_hooligans.jpeg',
     gv: 4,
     ga: 3,
     competicao: 'Triangular Liga Valhalla 2026',
@@ -133,6 +137,7 @@ const JOGOS = [
   {
     id: 6,
     adversario: 'Manicos',
+    escudo: 'img/escudo_manicos.jpeg',
     gv: 6,
     ga: 6,
     competicao: 'Triangular Liga Valhalla 2026',
@@ -147,6 +152,7 @@ const JOGOS = [
   {
     id: 18,
     adversario: 'Boavista FC',
+    escudo: 'img/escudo_boavista.jpg',
     gv: 1,
     ga: 8,
     competicao: 'Amistoso',
@@ -158,7 +164,7 @@ const JOGOS = [
   {
     id: 16,
     adversario: 'A. A. Alto Alegre',
-    escudo: 'img/escudo_altoalegre.png',
+    escudo: 'img/escudo_altoalegre.jpeg',
     gv: 3,
     ga: 4,
     competicao: 'Amistoso',
@@ -170,6 +176,7 @@ const JOGOS = [
   {
     id: 15,
     adversario: 'Astro E.C.',
+    escudo: 'img/escudo_astro.jpeg',
     gv: 2,
     ga: 2,
     competicao: 'Amistoso',
@@ -190,6 +197,7 @@ const JOGOS = [
   {
     id: 17,
     adversario: 'Hooligans FC',
+    escudo: 'img/escudo_hooligans.jpeg',
     gv: 10,
     ga: 12,
     competicao: 'Contra',
@@ -201,6 +209,7 @@ const JOGOS = [
   {
     id: 14,
     adversario: 'Astro E.C.',
+    escudo: 'img/escudo_astro.jpeg',
     gv: 19,
     ga: 12,
     competicao: 'Contra',
@@ -216,6 +225,7 @@ const JOGOS = [
   {
     id: 5,
     adversario: 'Sporting Magnatas',
+    escudo: 'img/escudo_magnatas.jpg',
     gv: 6,
     ga: 8,
     competicao: 'Copa FJU 2026 – 2ª edição',
@@ -229,6 +239,7 @@ const JOGOS = [
   {
     id: 13,
     adversario: 'Força Jovem Universal',
+    escudo: 'img/escudo_fju.jfif',
     gv: 5,
     ga: 8,
     competicao: 'Copa FJU 2026 – 2ª edição',
@@ -240,6 +251,7 @@ const JOGOS = [
   {
     id: 12,
     adversario: 'Astro E.C.',
+    escudo: 'img/escudo_astro.jpeg',
     gv: 9,
     ga: 4,
     competicao: 'Copa FJU 2026 – 2ª edição',
@@ -251,6 +263,7 @@ const JOGOS = [
   {
     id: 11,
     adversario: 'Sporting Magnatas',
+    escudo: 'img/escudo_magnatas.jpg',
     gv: 11,
     ga: 9,
     competicao: 'Copa FJU 2026 – 2ª edição',
@@ -266,6 +279,7 @@ const JOGOS = [
   {
     id: 4,
     adversario: 'Sporting Magnatas',
+    escudo: 'img/escudo_magnatas.jpg',
     gv: 5,
     ga: 5,
     competicao: 'Estreia da camisa oficial',
@@ -278,6 +292,7 @@ const JOGOS = [
   {
     id: 10,
     adversario: 'Astro E.C.',
+    escudo: 'img/escudo_astro.jpeg',
     gv: 15,
     ga: 20,
     competicao: 'Amistoso',
@@ -293,6 +308,7 @@ const JOGOS = [
   {
     id: 3,
     adversario: 'Astro EC',
+    escudo: 'img/escudo_astro.jpeg',
     gv: 8,
     ga: 3,
     competicao: 'Copa FJU 2025 – 1ª edição',
@@ -309,6 +325,7 @@ const JOGOS = [
   {
     id: 2,
     adversario: 'Astro EC',
+    escudo: 'img/escudo_astro.jpeg',
     gv: 6,
     ga: 5,
     competicao: 'Astro Cup 2025',
@@ -319,6 +336,7 @@ const JOGOS = [
   {
     id: 1,
     adversario: 'Fluxo',
+    escudo: 'img/escudo_fluxo.png',
     r: 'D',
     competicao: 'Primeiro jogo da história',
     data: '03/08/2025',
