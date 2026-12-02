@@ -99,6 +99,13 @@ const JOGADORES = [
     foto: F + 'default.jfif'
   },
   {
+    id: 'luan',
+    nome: 'Luan',
+    num: 1,
+    pos: ['Goleiro'],
+    foto: F + 'default.jfif'
+  },
+  {
     id: 'jonas',
     nome: 'Jonas Marcelo',
     num: 1,

@@ -4,6 +4,15 @@
 
 @import url('https://fonts.googleapis.com/css2?family=Anton&family=Barlow:wght@400;500;600&display=swap');
 
+/* Fonte Norse (títulos e textos grandes) — arquivo em fonts/Norse.otf */
+@font-face {
+    font-family: 'Norse';
+    src: local('Norse'), url('fonts/Norse.otf') format('opentype'), url('fonts/Norse.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
 
 /* ========================================
    VARIÁVEIS
@@ -43,7 +52,7 @@ body {
 h1,
 h2,
 h3 {
-    font-family: Anton, sans-serif;
+    font-family: Norse, Anton, sans-serif;
     font-weight: 400;
     line-height: 1.1;
     letter-spacing: .01em;
@@ -96,7 +105,7 @@ header {
     align-items: center;
     gap: 10px;
     text-decoration: none;
-    font: 1.5rem Anton;
+    font: 1.5rem Norse, Anton;
     margin-right: auto;
 }
 
@@ -224,7 +233,7 @@ nav a.ativo {
 
 .info b {
     display: block;
-    font: 1.6rem Anton;
+    font: 1.6rem Norse, Anton;
     color: var(--o);
 }
 
@@ -245,7 +254,7 @@ nav a.ativo {
 }
 
 .stats b {
-    font: 2rem Anton;
+    font: 2rem Norse, Anton;
     display: block;
     color: var(--o);
 }
@@ -321,7 +330,7 @@ a.card:hover {
     align-items: center;
     justify-content: space-between;
     margin: 12px 0;
-    font: 1.7rem Anton;
+    font: 1.7rem Norse, Anton;
 }
 
 .esc,
@@ -336,7 +345,7 @@ a.card:hover {
     background: var(--l);
     display: grid;
     place-items: center;
-    font: 1.6rem Anton;
+    font: 1.6rem Norse, Anton;
 }
 
 .tag {
@@ -383,7 +392,7 @@ a.card:hover {
     position: absolute;
     top: 8px;
     right: 14px;
-    font: 2.4rem Anton;
+    font: 2.4rem Norse, Anton;
     text-shadow: 0 2px 8px #000;
 }
 
@@ -433,7 +442,7 @@ a.card:hover {
 }
 
 .big {
-    font: 6rem/1 Anton;
+    font: 6rem/1 Norse, Anton;
     color: var(--r);
 }
 
@@ -452,7 +461,7 @@ a.card:hover {
     justify-content: center;
     align-items: center;
     gap: 20px;
-    font: clamp(2.2rem, 7vw, 3.8rem) Anton;
+    font: clamp(2.2rem, 7vw, 3.8rem) Norse, Anton;
     margin: 16px 0;
     text-align: center;
 }
@@ -496,7 +505,7 @@ a.card:hover {
     border-radius: 50%;
     background: var(--r);
     border: 2px solid #fff;
-    font: 1.2rem Anton;
+    font: 1.2rem Norse, Anton;
 }
 
 .atl span {
@@ -573,7 +582,7 @@ a.card:hover {
 
 .ident b {
     display: block;
-    font: 1.5rem Anton;
+    font: 1.5rem Norse, Anton;
     color: var(--o);
 }
 

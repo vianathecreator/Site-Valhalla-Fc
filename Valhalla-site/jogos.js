@@ -20,6 +20,29 @@ const JOGOS = [
   // ==========================================
 
   {
+    id: 20,
+    adversario: 'Teimosos',
+    gv: 7,
+    ga: 2,
+    competicao: 'Copa FJU – 3ª edição',
+    fase: '4ª rodada – Fase de Grupos',
+    data: '29/11/2026',
+    horario: '17:00',
+    local: 'CEU Alto Alegre',
+    gols: [
+      { j: 'thiago', nome: 'Thiago Roberto', qtd: 5 },
+      { j: 'edu', nome: 'Edu', qtd: 2 }
+    ],
+    escalacao: [
+      { pos: 'GOL', j: 'luan', num: 1 },
+      { pos: 'FIX', j: 'edu' },
+      { pos: 'ALE', j: 'mateus' },
+      { pos: 'ALD', j: 'felipe' },
+      { pos: 'PIV', j: 'thiago' }
+    ]
+  },
+
+  {
     id: 19,
     adversario: 'Astro E.C.',
     gv: 5,
