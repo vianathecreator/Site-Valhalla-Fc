@@ -5,10 +5,11 @@ const CLUBE = {
   redes: { Instagram: 'https://www.instagram.com/valhallafcbr/', TikTok: '', YouTube: '', WhatsApp: '', Email: '' }
 };
 const NOTICIAS = [
-  { data: '29/11/2026', titulo: 'Thiago faz 5 gols na goleada do Valhalla', texto: 'O atacante Thiago Roberto marcou 5 gols na goleada de 7 a 2 do Valhalla contra o Teimosos na última rodada da Copa FJU. Eduardo fez os outros dois gols.', link: 'jogos.html#20', botao: 'Ver a partida' },
+  { data: '04/12/2026', titulo: 'Thiago faz 5 gols na goleada do Valhalla', texto: 'O atacante Thiago Roberto marcou 5 gols na goleada de 7 a 2 do Valhalla contra o Teimosos na última rodada da Copa FJU. Eduardo fez os outros dois gols.', link: 'jogos.html#20', botao: 'Ver a partida' },
   { data: '02/12/2026', titulo: 'Valhalla lança página oficial de estatísticas', texto: 'Confira os rankings de artilheiros e jogadores com mais partidas registradas, com filtros por temporada. Confira também os totais de assistências registrados por temporada.', link: 'estatisticas.html' },
   { data: '02/12/2026', titulo: 'A história do Valhalla agora está no site', texto: 'Consulte os resultados, autores dos gols e escalações disponíveis das temporadas de 2025 e 2026, incluindo partidas de campo e futsal.', link: 'jogos.html' },
   { data: '29/11/2026', titulo: 'Valhalla goleia o Teimosos por 7 a 2', texto: 'Os Guerreiros da Quebrada conquistaram uma vitória na quarta rodada da Copa FJU, no CEU Alto Alegre, com cinco gols de Thiago e dois de Edu.', link: 'jogos.html#20' },
+  { data: '29/11/2026', titulo: 'Thiago marca cinco gols na Copa FJU', texto: 'O camisa 9 foi o destaque ofensivo na vitória sobre o Teimosos, balançando as redes cinco vezes. Confira seus números pelo clube.', link: 'jogador.html?id=thiago' }
 ];
 // ===== FIM DO CONTEÚDO =====
 
@@ -24,7 +25,7 @@ const cardJogo = j => `<a class="card jogo" href="jogos.html#${j.id}"><div class
 const redes = (c = 'btn o') => Object.entries(CLUBE.redes).filter(([, v]) => v).map(([k, v]) => `<a class="${c}" href="${v.includes('@') && !v.startsWith('http') ? 'mailto:' + v : v}" target="_blank" rel="noopener">${k}</a>`).join('');
 
 // Cabeçalho e rodapé (iguais em todas as páginas)
-const NAV = [['index', 'Início'], ['jogos', 'Jogos'], ['elenco', 'Elenco'], ['estatisticas', 'Estatísticas'], ['titulos', 'Títulos'], ['torcedor', 'Área do torcedor'], ['sobre', 'Sobre nós']];
+const NAV = [['index', 'Início'], ['jogos', 'Jogos'], ['elenco', 'Elenco'], ['estatisticas', 'Estatísticas'], ['titulos', 'Títulos'], ['apoie', 'Apoie'], ['sobre', 'Sobre nós']];
 let at = location.pathname.split('/').pop().replace('.html', '') || 'index';
 if (at === 'jogador') at = 'elenco';
 $('#topo').innerHTML = `<div class="hd"><a class="marca" href="index.html"><img src="img/escudo_valhalla.png" alt="Escudo do Valhalla">VALHALLA FC</a><button class="menu" aria-label="Abrir menu">☰</button><nav>${NAV.map(([a, t]) => `<a href="${a}.html"${a === at ? ' class="ativo"' : ''}>${t}</a>`).join('')}</nav></div>`;

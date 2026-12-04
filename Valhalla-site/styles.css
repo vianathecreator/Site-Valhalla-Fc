@@ -863,3 +863,72 @@ footer {
 .perfil-redes { display:flex; flex-wrap:wrap; gap:24px; }
 .perfil-redes a { display:flex; flex-direction:column; gap:5px; overflow-wrap:anywhere; }
 @media(max-width:650px){.perfil-colunas{grid-template-columns:1fr;gap:32px;}.perfil-detalhes .card{padding:20px;} .perfil .stats{flex-wrap:wrap;} .perfil .stats .card{min-width:95px;}}
+
+
+/* ========================================
+   APOIE
+======================================== */
+
+.apoie-bloco {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr;
+    gap: 40px;
+    align-items: center;
+    padding: 36px 0;
+    border-bottom: 1px solid var(--l);
+}
+
+.apoie-bloco.um {
+    grid-template-columns: 1fr;
+}
+
+.apoie-bloco p {
+    color: var(--m);
+    font-size: 1.1rem;
+    margin-bottom: 14px;
+    max-width: 70ch;
+}
+
+.apoie-bloco .btn {
+    margin-top: 10px;
+}
+
+.apoie .qr {
+    text-align: center;
+}
+
+.apoie .qr img {
+    width: min(100%, 320px);
+    border-radius: 12px;
+    background: #fff;
+    box-shadow: 0 0 40px #e4141b55;
+}
+
+.apoie .qr span {
+    display: block;
+    margin-top: 12px;
+    color: var(--m);
+    font-size: .95rem;
+}
+
+.equipe {
+    margin-top: 20px;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+}
+
+.equipe .card p {
+    font-size: 1rem;
+}
+
+.fecho {
+    margin-top: 40px;
+    text-align: center;
+    font: clamp(1.6rem, 4vw, 2.6rem)/1.2 Norse, Anton;
+    text-transform: uppercase;
+}
+
+@media (max-width: 760px) {
+    .apoie-bloco {
+        grid-template-columns: 1fr;
+    }
+}
