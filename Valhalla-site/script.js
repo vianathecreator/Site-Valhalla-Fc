@@ -5,6 +5,7 @@ const CLUBE = {
   redes: { Instagram: 'https://www.instagram.com/valhallafcbr/', TikTok: '', YouTube: '', WhatsApp: '', Email: '' }
 };
 const NOTICIAS = [
+  { data: '04/12/2026', titulo: 'Thiago faz 5 gols na goleada do Valhalla', texto: 'O atacante Thiago Roberto marcou 5 gols na goleada de 7 a 2 do Valhalla contra o Teimosos na última rodada da Copa FJU. Eduardo fez os outros dois gols.', link: 'jogos.html#20', botao: 'Ver a partida' },
   { data: '02/12/2026', titulo: 'Valhalla lança página oficial de estatísticas', texto: 'Confira os rankings de artilheiros e jogadores com mais partidas registradas, com filtros por temporada. Confira também os totais de assistências registrados por temporada.', link: 'estatisticas.html' },
   { data: '02/12/2026', titulo: 'A história do Valhalla agora está no site', texto: 'Consulte os resultados, autores dos gols e escalações disponíveis das temporadas de 2025 e 2026, incluindo partidas de campo e futsal.', link: 'jogos.html' },
   { data: '29/11/2026', titulo: 'Valhalla goleia o Teimosos por 7 a 2', texto: 'Os Guerreiros da Quebrada conquistaram uma vitória na quarta rodada da Copa FJU, no CEU Alto Alegre, com cinco gols de Thiago e dois de Edu.', link: 'jogos.html#20' },
@@ -33,8 +34,24 @@ $('#rodape').innerHTML = `<div class="ft"><div><h3>Valhalla FC</h3><p>Guerreiros
 
 // Início
 if (pg === 'inicio') {
+  // Destaque do topo: sempre a notícia mais recente (primeira de NOTICIAS)
+  const ult = NOTICIAS[0];
+  $('#hero-data').textContent = 'Última notícia · ' + ult.data;
+  $('#hero-titulo').textContent = ult.titulo;
+  $('#hero-texto').textContent = ult.texto;
+  $('#hero-link').href = ult.link;
+  $('#hero-link').textContent = ult.botao || 'Ler notícia';
+
+  // Próximos jogos: só os que ainda não aconteceram
+  const hoje = new Date(); hoje.setHours(0, 0, 0, 0);
+  const dia = d => { const [dd, mm, aa] = d.split('/'); return new Date(+aa, mm - 1, +dd); };
+  const prox = PROXIMOS.filter(p => dia(p.data) >= hoje).sort((a, b) => dia(a.data) - dia(b.data));
+  if (prox.length) {
+    $('#prox-sec').hidden = false;
+    $('#prox').innerHTML = prox.map(p => `<div class="card jogo"><div class="l">${p.data}${p.competicao ? '<br>' + p.competicao : ''}</div><div class="p">${vesc}<span>x</span>${esc(p)}</div><div class="l"><b>Valhalla x ${p.adversario}</b> <span class="tag A">Agendado</span></div></div>`).join('');
+  }
   $('#res').innerHTML = JOGOS.slice(0, 3).map(cardJogo).join('');
-  $('#nots').innerHTML = NOTICIAS.map(n => `<a class="card" href="${n.link}"><div class="l">${n.data}</div><h3>${n.titulo}</h3><p>${n.texto}</p></a>`).join('');
+  $('#nots').innerHTML = NOTICIAS.slice(1).map(n => `<a class="card" href="${n.link}"><div class="l">${n.data}</div><h3>${n.titulo}</h3><p>${n.texto}</p></a>`).join('');
 }
 
 // Elenco

@@ -1330,3 +1330,15 @@ JOGOS.forEach(j => { if (ESCALACOES_HISTORICAS[j.id]) Object.assign(j, ESCALACOE
 
 // Totais informados por temporada, sem atribuição a partidas.
 const ASSISTENCIAS_TEMPORADA = { "2025": {}, "2026": { gui: 3, bigode: 3, mateus: 3, edu: 8, neguinho: 4, thiago: 4, felipe: 4, kelven: 17, luan: 5, rafael: 2 } };
+
+
+// ==========================================
+// PRÓXIMOS JOGOS (aparecem na página inicial)
+// Depois que o jogo acontecer, apague daqui e cadastre o resultado em JOGOS acima.
+// Jogos com data já passada somem sozinhos da página inicial.
+// ==========================================
+const PROXIMOS = [
+  { adversario: 'Hooligans', escudo: 'img/escudo_hooligans.jpeg', data: '06/12/2026' },
+  { adversario: 'Alto Alegre Azul Claro', escudo: 'img/escudo_azulclaro.jpeg', data: '13/12/2026' },
+  { adversario: 'Alto Alegre Dragão Azul', escudo: 'img/escudo_altoalegre.jpeg', data: '13/12/2026' }
+];
