@@ -1,0 +1,16 @@
+# Segredos e credenciais — nunca versionar
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Vercel / Node / sistema
+.vercel/
+node_modules/
+*.log
+.DS_Store
+Thumbs.db
+
+# Relatórios internos e artefatos de teste
+test-results/
