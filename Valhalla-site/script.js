@@ -5,11 +5,10 @@ const CLUBE = {
   redes: { Instagram: 'https://www.instagram.com/valhallafcbr/', TikTok: '', YouTube: '', WhatsApp: '', Email: '' }
 };
 const NOTICIAS = [
-  { data: '04/12/2026', titulo: 'Thiago faz 5 gols na goleada do Valhalla', texto: 'O atacante Thiago Roberto marcou 5 gols na goleada de 7 a 2 do Valhalla contra o Teimosos na última rodada da Copa FJU. Eduardo fez os outros dois gols.', link: 'jogos.html#20', botao: 'Ver a partida' },
+  { data: '29/11/2026', titulo: 'Thiago faz 5 gols na goleada do Valhalla', texto: 'O atacante Thiago Roberto marcou 5 gols na goleada de 7 a 2 do Valhalla contra o Teimosos na última rodada da Copa FJU. Eduardo fez os outros dois gols.', link: 'jogos.html#20', botao: 'Ver a partida' },
   { data: '02/12/2026', titulo: 'Valhalla lança página oficial de estatísticas', texto: 'Confira os rankings de artilheiros e jogadores com mais partidas registradas, com filtros por temporada. Confira também os totais de assistências registrados por temporada.', link: 'estatisticas.html' },
   { data: '02/12/2026', titulo: 'A história do Valhalla agora está no site', texto: 'Consulte os resultados, autores dos gols e escalações disponíveis das temporadas de 2025 e 2026, incluindo partidas de campo e futsal.', link: 'jogos.html' },
   { data: '29/11/2026', titulo: 'Valhalla goleia o Teimosos por 7 a 2', texto: 'Os Guerreiros da Quebrada conquistaram uma vitória na quarta rodada da Copa FJU, no CEU Alto Alegre, com cinco gols de Thiago e dois de Edu.', link: 'jogos.html#20' },
-  { data: '29/11/2026', titulo: 'Thiago marca cinco gols na Copa FJU', texto: 'O camisa 9 foi o destaque ofensivo na vitória sobre o Teimosos, balançando as redes cinco vezes. Confira seus números pelo clube.', link: 'jogador.html?id=thiago' }
 ];
 // ===== FIM DO CONTEÚDO =====
 
