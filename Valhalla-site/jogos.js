@@ -23,6 +23,45 @@ const JOGOS = [
   // ==========================================
 
   {
+    id: 24,
+    adversario: 'Alto Alegre Azul Claro',
+    escudo: 'img/escudo_azulclaro.jpeg',
+    gv: 1,
+    ga: 5,
+    competicao: 'Copa FJU – 3ª edição',
+    fase: '1ª rodada – Fase de Grupos (jogo atrasado)',
+    data: '06/12/2026',
+    horario: '17:00',
+    local: 'CEU Alto Alegre',
+    gols: [
+      { j: 'felipe', nome: 'Felipe Viana', qtd: 1 }
+    ],
+    assistencias: [
+      { j: 'guilherme-69', qtd: 1 }
+    ],
+    escalacao: [
+      { pos: 'GOL', j: 'jonas' },
+      { pos: 'FIX', j: 'edu' },
+      { pos: 'ALE', j: 'mateus' },
+      { pos: 'ALD', j: 'felipe', res: 'guilherme-69' },
+      { pos: 'PIV', j: 'thiago' }
+    ]
+  },
+
+  {
+    id: 23,
+    adversario: 'Hooligans',
+    escudo: 'img/escudo_hooligans.jpeg',
+    gv: 3,
+    ga: 0,
+    competicao: 'Copa FJU – 3ª edição',
+    fase: '5ª rodada – Fase de Grupos',
+    data: '06/12/2026',
+    local: 'CEU Alto Alegre',
+    obs: 'Vitória por W.O.'
+  },
+
+  {
     id: 20,
     adversario: 'Teimosos',
     escudo: 'img/escudo_teimosos.jpeg',
@@ -1329,7 +1368,7 @@ const ESCALACOES_HISTORICAS = {
 JOGOS.forEach(j => { if (ESCALACOES_HISTORICAS[j.id]) Object.assign(j, ESCALACOES_HISTORICAS[j.id]); });
 
 // Totais informados por temporada, sem atribuição a partidas.
-const ASSISTENCIAS_TEMPORADA = { "2025": {}, "2026": { gui: 3, bigode: 3, mateus: 3, edu: 8, neguinho: 4, thiago: 4, felipe: 4, kelven: 17, luan: 5, rafael: 2 } };
+const ASSISTENCIAS_TEMPORADA = { "2025": {}, "2026": { gui: 3, bigode: 3, mateus: 3, edu: 8, neguinho: 4, thiago: 4, felipe: 4, kelven: 17, luan: 5, rafael: 2, "guilherme-69": 1 } };
 
 
 // ==========================================
@@ -1338,7 +1377,6 @@ const ASSISTENCIAS_TEMPORADA = { "2025": {}, "2026": { gui: 3, bigode: 3, mateus
 // Jogos com data já passada somem sozinhos da página inicial.
 // ==========================================
 const PROXIMOS = [
-  { adversario: 'Hooligans', escudo: 'img/escudo_hooligans.jpeg', data: '06/12/2026' },
-  { adversario: 'Alto Alegre Azul Claro', escudo: 'img/escudo_azulclaro.jpeg', data: '13/12/2026' },
-  { adversario: 'Alto Alegre Dragão Azul', escudo: 'img/escudo_altoalegre.jpeg', data: '13/12/2026' }
+  { adversario: 'Alto Alegre Dragão Azul', escudo: 'img/escudo_altoalegre.jpeg', data: '13/12/2026' },
+  { adversario: 'Manicos', escudo: 'img/escudo_manicos.jpeg', data: '20/12/2026' }
 ];
